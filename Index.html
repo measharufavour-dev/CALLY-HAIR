@@ -1,0 +1,2653 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cally Hair Beauty Store | Luxury Human Hair Nigeria</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,900;1,400;1,600&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&family=Cinzel:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <style>
+      *,
+      *::before,
+      *::after {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      :root {
+        --purple: #7b458b;
+        --purple-mid: #6a3878;
+        --purple-deep: #3d1f47;
+        --purple-glow: rgba(123, 69, 139, 0.45);
+        --purple-soft: #a06ab4;
+        --purple-pale: rgba(123, 69, 139, 0.12);
+        --gold: #c9a96e;
+        --gold-light: #e8d5a3;
+        --silver: #b8b8c8;
+        --silver-light: #dcdce8;
+        --black: #050508;
+        --dark: #0c0a10;
+        --dark-2: #120f18;
+        --dark-3: #1a1520;
+        --dark-4: #221d2a;
+        --white: #faf8fc;
+        --text: #d8d4e0;
+        --transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: var(--black);
+        color: var(--text);
+        font-family: "DM Sans", sans-serif;
+        font-weight: 300;
+        line-height: 1.6;
+        overflow-x: hidden;
+      }
+
+      /* ─── SCROLLBAR ─── */
+      ::-webkit-scrollbar {
+        width: 4px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--dark);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--purple);
+        border-radius: 2px;
+      }
+
+      /* ─── NOISE OVERLAY ─── */
+      body::before {
+        content: "";
+        position: fixed;
+        inset: 0;
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stichTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.04'/%3E%3C/svg%3E");
+        pointer-events: none;
+        z-index: 1000;
+        opacity: 0.3;
+      }
+
+      /* ─── TYPOGRAPHY ─── */
+      .serif {
+        font-family: "Playfair Display", serif;
+      }
+      .cinzel {
+        font-family: "Cinzel", serif;
+      }
+
+      /* ─── CONTAINER ─── */
+      .container {
+        max-width: 1380px;
+        margin: 0 auto;
+        padding: 0 40px;
+      }
+
+      /* ─── NAVBAR ─── */
+      .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        z-index: 999;
+        padding: 20px 0;
+        background: rgba(5, 5, 8, 0.88);
+        backdrop-filter: blur(20px);
+        border-bottom: 1px solid rgba(123, 69, 139, 0.2);
+        transition: var(--transition);
+      }
+      .navbar.scrolled {
+        padding: 14px 0;
+        border-bottom-color: rgba(123, 69, 139, 0.4);
+      }
+      .nav-inner {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .logo {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+        text-decoration: none;
+      }
+      .logo-mark {
+        width: 46px;
+        height: 46px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-family: "Cinzel", serif;
+        font-weight: 700;
+        font-size: 18px;
+        color: white;
+        box-shadow: 0 0 20px var(--purple-glow);
+        position: relative;
+      }
+      .logo-mark::after {
+        content: "";
+        position: absolute;
+        inset: -3px;
+        border-radius: 50%;
+        border: 1px solid rgba(123, 69, 139, 0.4);
+      }
+      .logo-name {
+        font-family: "Cinzel", serif;
+        font-size: 1.15rem;
+        font-weight: 600;
+        letter-spacing: 3px;
+        color: var(--white);
+      }
+      .logo-name span {
+        color: var(--purple-soft);
+      }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 36px;
+        list-style: none;
+      }
+      .nav-links a {
+        font-size: 0.82rem;
+        font-weight: 500;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        color: var(--silver);
+        text-decoration: none;
+        transition: color 0.3s;
+        position: relative;
+      }
+      .nav-links a::after {
+        content: "";
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 0;
+        height: 1px;
+        background: var(--purple-soft);
+        transition: width 0.3s;
+      }
+      .nav-links a:hover {
+        color: var(--white);
+      }
+      .nav-links a:hover::after {
+        width: 100%;
+      }
+      .nav-wa-btn {
+        background: var(--purple);
+        color: white !important;
+        padding: 10px 22px;
+        border-radius: 40px;
+        font-size: 0.78rem !important;
+        letter-spacing: 1.5px !important;
+        transition: var(--transition) !important;
+        box-shadow: 0 4px 16px var(--purple-glow);
+      }
+      .nav-wa-btn:hover {
+        background: var(--purple-soft) !important;
+        box-shadow: 0 8px 24px var(--purple-glow) !important;
+        transform: translateY(-2px);
+      }
+      .nav-wa-btn::after {
+        display: none !important;
+      }
+
+      /* ─── HAMBURGER ─── */
+      .hamburger {
+        display: none;
+        flex-direction: column;
+        gap: 5px;
+        cursor: pointer;
+        padding: 4px;
+      }
+      .hamburger span {
+        display: block;
+        width: 24px;
+        height: 2px;
+        background: var(--silver-light);
+        border-radius: 2px;
+        transition: 0.3s;
+      }
+
+      /* ─── HERO ─── */
+      .hero {
+        margin-top: 2rem;
+        padding-top: 1rem;
+        min-height: 100vh;
+        position: relative;
+        display: flex;
+        align-items: left;
+        overflow: hidden;
+      }
+      .hero-bg {
+        position: absolute;
+        inset: 0;
+        background-image: url("assets/22.jpg");
+        background-size: cover;
+        background-position: 60% center;
+        transform: scale(1.05);
+        animation: heroZoom 20s ease-out forwards;
+      }
+      @keyframes heroZoom {
+        0% {
+          transform: scale(1.12);
+        }
+        100% {
+          transform: scale(1);
+        }
+      }
+      .hero-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          105deg,
+          rgba(5, 5, 8, 0.97) 0%,
+          rgba(12, 10, 16, 0.92) 35%,
+          rgba(61, 31, 71, 0.6) 65%,
+          rgba(5, 5, 8, 0.3) 100%
+        );
+      }
+      .hero-overlay-2 {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(5, 5, 8, 0.9) 0%,
+          transparent 50%
+        );
+      }
+      /* Purple orb */
+      .hero-orb {
+        position: absolute;
+        width: 700px;
+        height: 700px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(123, 69, 139, 0.25) 0%,
+          transparent 70%
+        );
+        top: 50%;
+        left: 35%;
+        transform: translate(-50%, -50%);
+        animation: orbPulse 6s ease-in-out infinite;
+        pointer-events: none;
+      }
+      @keyframes orbPulse {
+        0%,
+        100% {
+          transform: translate(-50%, -50%) scale(1);
+          opacity: 0.8;
+        }
+        50% {
+          transform: translate(-50%, -50%) scale(1.1);
+          opacity: 1;
+        }
+      }
+      .hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 720px;
+        animation: heroFadeIn 1.2s ease forwards;
+      }
+      @keyframes heroFadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(40px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .hero-eyebrow {
+        font-family: "Cinzel", serif;
+        font-size: 0.7rem;
+        letter-spacing: 5px;
+        text-transform: uppercase;
+        color: var(--purple-soft);
+        margin-bottom: 24px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .hero-eyebrow::before,
+      .hero-eyebrow::after {
+        content: "";
+        display: block;
+        width: 40px;
+        height: 1px;
+        background: linear-gradient(90deg, transparent, var(--purple));
+      }
+      .hero-eyebrow::after {
+        background: linear-gradient(90deg, var(--purple), transparent);
+      }
+      .hero h1 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(3rem, 6.5vw, 6rem);
+        font-weight: 700;
+        line-height: 1;
+        color: var(--white);
+        margin-bottom: 12px;
+      }
+      .hero h1 em {
+        font-style: italic;
+        font-weight: 600;
+        color: var(--purple-soft);
+        display: block;
+      }
+      .hero-accent-line {
+        width: 80px;
+        height: 2px;
+        background: linear-gradient(90deg, var(--purple), var(--gold));
+        margin: 28px 0;
+      }
+      .hero-sub {
+        font-size: 1.05rem;
+        font-weight: 300;
+        color: var(--silver);
+        max-width: 500px;
+        margin-bottom: 44px;
+        line-height: 1.7;
+      }
+      .hero-ctas {
+        display: flex;
+        gap: 20px;
+        flex-wrap: wrap;
+        align-items: center;
+      }
+      .btn-royal {
+        background: linear-gradient(135deg, var(--purple), var(--purple-mid));
+        color: white;
+        padding: 16px 40px;
+        font-family: "DM Sans", sans-serif;
+        font-size: 0.82rem;
+        font-weight: 500;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        text-decoration: none;
+        border: none;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        transition: var(--transition);
+        box-shadow: 0 8px 32px var(--purple-glow);
+        clip-path: polygon(
+          0 0,
+          calc(100% - 12px) 0,
+          100% 12px,
+          100% 100%,
+          12px 100%,
+          0 calc(100% - 12px)
+        );
+      }
+      .btn-royal:hover {
+        background: linear-gradient(135deg, var(--purple-soft), var(--purple));
+        transform: translateY(-4px);
+        box-shadow: 0 16px 48px var(--purple-glow);
+      }
+      .btn-ghost {
+        background: transparent;
+        color: var(--silver-light);
+        padding: 15px 36px;
+        font-family: "DM Sans", sans-serif;
+        font-size: 0.82rem;
+        font-weight: 500;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        text-decoration: none;
+        border: 1px solid rgba(184, 184, 200, 0.3);
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        transition: var(--transition);
+      }
+      .btn-ghost:hover {
+        border-color: var(--purple-soft);
+        color: var(--purple-soft);
+        background: rgba(123, 69, 139, 0.08);
+        transform: translateY(-4px);
+      }
+      .hero-stats {
+        padding-top: 2rem;
+        position: absolute;
+        bottom: 60px;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 2;
+        display: flex;
+        gap: 50px;
+        animation: heroFadeIn 1.5s 0.5s ease both;
+      }
+      .hero-stat {
+        text-align: center;
+        display: flex;
+        flex-direction: column;
+        gap: 0.2rem;
+      }
+      .hero-stat-num {
+        font-family: "Playfair Display", serif;
+        font-size: 2.2rem;
+        font-weight: 700;
+        color: var(--white);
+        display: block;
+      }
+      .hero-stat-num span {
+        color: var(--purple-soft);
+      }
+      .hero-stat-label {
+        font-size: 0.7rem;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        color: var(--silver);
+      }
+      .hero-stat-divider {
+        width: 1px;
+        background: linear-gradient(
+          to bottom,
+          transparent,
+          rgba(123, 69, 139, 0.5),
+          transparent
+        );
+        align-self: stretch;
+      }
+
+      /* ─── SECTION SHARED ─── */
+      .section {
+        padding: 100px 0;
+      }
+      .section-label {
+        font-family: "Cinzel", serif;
+        font-size: 0.65rem;
+        letter-spacing: 5px;
+        text-transform: uppercase;
+        color: var(--purple-soft);
+        margin-bottom: 16px;
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .section-label::before {
+        content: "";
+        width: 30px;
+        height: 1px;
+        background: var(--purple);
+      }
+      .section-title {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2rem, 3.5vw, 3.2rem);
+        font-weight: 700;
+        color: var(--white);
+        line-height: 1.2;
+        margin-bottom: 16px;
+      }
+      .section-title em {
+        font-style: italic;
+        font-weight: 400;
+        color: var(--purple-soft);
+      }
+      .section-sub {
+        color: var(--silver);
+        font-size: 0.95rem;
+        max-width: 560px;
+        line-height: 1.7;
+      }
+
+      /* ─── SHOWROOM / SEARCH ─── */
+      .showroom-header {
+        background: var(--dark);
+        border-bottom: 1px solid rgba(123, 69, 139, 0.2);
+      }
+      .showroom-header-inner {
+        padding: 60px 0 0;
+        text-align: center;
+      }
+      .showroom-header-inner .section-label {
+        justify-content: center;
+      }
+      .showroom-header-inner .section-label::before {
+        display: none;
+      }
+      .showroom-header-inner .section-title {
+        margin: 0 auto 12px;
+      }
+      .showroom-header-inner .section-sub {
+        margin: 0 auto 40px;
+      }
+
+      /* Search */
+      .search-zone {
+        max-width: 680px;
+        margin: 0 auto;
+      }
+      .search-input-wrap {
+        display: flex;
+        align-items: center;
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(123, 69, 139, 0.4);
+        border-radius: 60px;
+        padding: 6px 6px 6px 26px;
+        transition: var(--transition);
+        margin-bottom: 28px;
+      }
+      .search-input-wrap:focus-within {
+        border-color: var(--purple);
+        box-shadow:
+          0 0 0 3px rgba(123, 69, 139, 0.15),
+          0 8px 32px rgba(123, 69, 139, 0.15);
+      }
+      .search-input-wrap input {
+        flex: 1;
+        background: transparent;
+        border: none;
+        outline: none;
+        color: var(--white);
+        font-family: "DM Sans", sans-serif;
+        font-size: 0.95rem;
+        font-weight: 300;
+      }
+      .search-input-wrap input::placeholder {
+        color: var(--silver);
+      }
+      .search-btn {
+        background: var(--purple);
+        border: none;
+        width: 44px;
+        height: 44px;
+        border-radius: 50%;
+        color: white;
+        font-size: 0.95rem;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: var(--transition);
+        flex-shrink: 0;
+      }
+      .search-btn:hover {
+        background: var(--purple-soft);
+        transform: scale(1.05);
+      }
+      .clear-btn {
+        background: transparent;
+        border: none;
+        color: var(--silver);
+        font-size: 0.85rem;
+        cursor: pointer;
+        padding: 0 12px;
+        transition: color 0.2s;
+      }
+      .clear-btn:hover {
+        color: var(--white);
+      }
+
+      /* Filter Tags */
+      .filter-tags {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        padding: 28px 0;
+      }
+      .filter-tag {
+        font-family: "DM Sans", sans-serif;
+        font-size: 0.75rem;
+        font-weight: 500;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        padding: 9px 24px;
+        border-radius: 40px;
+        border: 1px solid rgba(123, 69, 139, 0.3);
+        background: transparent;
+        color: var(--silver);
+        cursor: pointer;
+        transition: var(--transition);
+      }
+      .filter-tag:hover {
+        border-color: var(--purple-soft);
+        color: var(--white);
+        background: var(--purple-pale);
+      }
+      .filter-tag.active {
+        background: var(--purple);
+        border-color: var(--purple);
+        color: white;
+        box-shadow: 0 4px 16px var(--purple-glow);
+      }
+
+      /* Result count */
+      .result-bar {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 16px 0 32px;
+        border-top: 1px solid rgba(123, 69, 139, 0.12);
+      }
+      .result-count {
+        font-size: 0.8rem;
+        letter-spacing: 1px;
+        color: var(--silver);
+      }
+      .result-count strong {
+        color: var(--purple-soft);
+      }
+
+      /* ─── PRODUCT GRID ─── */
+      .products-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+        gap: 40px;
+      }
+
+      /* ─── PRODUCT CARD ─── */
+      .product-card {
+        background: var(--dark-2);
+        border: 1px solid rgba(123, 69, 139, 0.15);
+        border-radius: 12px;
+        overflow: hidden;
+        transition: var(--transition);
+        position: relative;
+      }
+      .product-card:hover {
+        transform: translateY(-10px);
+        border-color: rgba(123, 69, 139, 0.6);
+        box-shadow:
+          0 30px 60px rgba(0, 0, 0, 0.5),
+          0 0 0 1px rgba(123, 69, 139, 0.2);
+      }
+      .card-img-wrap {
+        position: relative;
+        height: 360px;
+        overflow: hidden;
+        background: var(--dark-3);
+      }
+      .card-img-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.7s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+        display: block;
+      }
+      .product-card:hover .card-img-wrap img {
+        transform: scale(1.07);
+      }
+      .card-badge {
+        position: absolute;
+        top: 16px;
+        left: 16px;
+        background: var(--purple);
+        color: white;
+        font-family: "Cinzel", serif;
+        font-size: 0.6rem;
+        letter-spacing: 2px;
+        padding: 5px 12px;
+        border-radius: 20px;
+      }
+      .card-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(12, 10, 16, 0.95) 0%,
+          transparent 50%
+        );
+        opacity: 0;
+        transition: 0.4s;
+      }
+      .product-card:hover .card-overlay {
+        opacity: 1;
+      }
+      .card-quick-info {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        padding: 20px;
+        transform: translateY(100%);
+        transition: transform 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      }
+      .product-card:hover .card-quick-info {
+        transform: translateY(0);
+      }
+      .quick-detail {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+        margin-bottom: 12px;
+      }
+      .quick-chip {
+        font-size: 0.68rem;
+        letter-spacing: 1px;
+        padding: 4px 10px;
+        border-radius: 20px;
+        background: rgba(123, 69, 139, 0.35);
+        border: 1px solid rgba(123, 69, 139, 0.5);
+        color: var(--silver-light);
+      }
+
+      .card-body {
+        padding: 24px 24px 8px;
+      }
+      .card-category {
+        font-size: 0.65rem;
+        letter-spacing: 2.5px;
+        text-transform: uppercase;
+        color: var(--purple-soft);
+        margin-bottom: 8px;
+        font-weight: 500;
+      }
+      .card-name {
+        font-family: "Playfair Display", serif;
+        font-size: 1.55rem;
+        font-weight: 600;
+        color: var(--white);
+        margin-bottom: 10px;
+        line-height: 1.2;
+      }
+      .card-desc {
+        font-size: 0.85rem;
+        color: var(--silver);
+        line-height: 1.6;
+        margin-bottom: 16px;
+      }
+
+      /* Details list */
+      .card-details {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+        padding: 16px 0;
+        border-top: 1px solid rgba(123, 69, 139, 0.12);
+        border-bottom: 1px solid rgba(123, 69, 139, 0.12);
+        margin-bottom: 16px;
+      }
+      .card-detail-item {
+        display: flex;
+        flex-direction: column;
+        gap: 2px;
+      }
+      .detail-label {
+        font-size: 0.62rem;
+        letter-spacing: 1.5px;
+        text-transform: uppercase;
+        color: var(--purple-soft);
+        font-weight: 500;
+      }
+      .detail-value {
+        font-size: 0.82rem;
+        color: var(--silver-light);
+        font-weight: 400;
+      }
+
+      .card-footer {
+        padding: 0 24px 24px;
+      }
+      .card-price-row {
+        display: flex;
+        align-items: flex-end;
+        justify-content: space-between;
+        margin-bottom: 14px;
+      }
+      .card-price {
+        font-family: "Playfair Display", serif;
+        font-size: 1.6rem;
+        font-weight: 700;
+        color: var(--purple-soft);
+        line-height: 1;
+      }
+      .card-price-sub {
+        font-size: 0.72rem;
+        color: var(--silver);
+        margin-bottom: 4px;
+        display: block;
+      }
+      .card-availability {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        font-size: 0.72rem;
+        color: #5bc28a;
+      }
+      .avail-dot {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: #5bc28a;
+        animation: pulse 2s infinite;
+      }
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.4;
+        }
+      }
+      .card-wa-btn {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        width: 100%;
+        padding: 13px;
+        background: rgba(37, 211, 102, 0.08);
+        border: 1px solid rgba(37, 211, 102, 0.4);
+        border-radius: 8px;
+        color: #25d366;
+        text-decoration: none;
+        font-family: "DM Sans", sans-serif;
+        font-size: 0.8rem;
+        font-weight: 600;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+        cursor: pointer;
+        transition: var(--transition);
+      }
+      .card-wa-btn:hover {
+        background: #25d366;
+        border-color: #25d366;
+        color: #000;
+        box-shadow: 0 6px 24px rgba(37, 211, 102, 0.25);
+      }
+
+      /* No Results */
+      .no-results {
+        grid-column: 1/-1;
+        text-align: center;
+        padding: 80px 20px;
+        color: var(--silver);
+      }
+      .no-results i {
+        font-size: 3rem;
+        color: var(--purple);
+        margin-bottom: 20px;
+        display: block;
+      }
+      .no-results h3 {
+        font-family: "Playfair Display", serif;
+        font-size: 1.8rem;
+        color: var(--white);
+        margin-bottom: 10px;
+      }
+
+      /* ─── WHY CALLY ─── */
+      .why-section {
+        background: var(--dark);
+        border-top: 1px solid rgba(123, 69, 139, 0.1);
+        border-bottom: 1px solid rgba(123, 69, 139, 0.1);
+      }
+      .why-grid {
+        display: grid;
+        grid-template-columns: 1fr 1.6fr;
+        gap: 80px;
+        align-items: center;
+      }
+      .why-visual {
+        position: relative;
+      }
+      .why-img {
+        width: 100%;
+        aspect-ratio: 3/4;
+        object-fit: cover;
+        border-radius: 4px;
+        border: 1px solid rgba(123, 69, 139, 0.2);
+      }
+      .why-img-accent {
+        position: absolute;
+        bottom: -20px;
+        right: -20px;
+        width: 60%;
+        aspect-ratio: 1;
+        border: 2px solid var(--purple);
+        border-radius: 4px;
+        pointer-events: none;
+        z-index: -1;
+      }
+      .why-features {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 32px;
+        margin-top: 48px;
+      }
+      .why-feature {
+        display: flex;
+        gap: 16px;
+        align-items: flex-start;
+      }
+      .why-icon {
+        width: 44px;
+        height: 44px;
+        border-radius: 8px;
+        background: var(--purple-pale);
+        border: 1px solid rgba(123, 69, 139, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--purple-soft);
+        font-size: 1.1rem;
+        flex-shrink: 0;
+        transition: var(--transition);
+      }
+      .why-feature:hover .why-icon {
+        background: var(--purple);
+        color: white;
+        box-shadow: 0 8px 24px var(--purple-glow);
+      }
+      .why-feature-title {
+        font-family: "Playfair Display", serif;
+        font-size: 1.05rem;
+        color: var(--white);
+        margin-bottom: 6px;
+      }
+      .why-feature-text {
+        font-size: 0.82rem;
+        color: var(--silver);
+        line-height: 1.6;
+      }
+
+      /* ─── VIDEO / SOCIAL SECTION ─── */
+      .media-section {
+        background: var(--black);
+      }
+      .media-intro {
+        text-align: center;
+        margin-bottom: 60px;
+      }
+      .media-intro .section-label {
+        justify-content: center;
+      }
+      .media-intro .section-label::before {
+        display: none;
+      }
+      .media-intro .section-sub {
+        margin: 0 auto;
+      }
+      .media-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 16px;
+      }
+      .media-card {
+        aspect-ratio: 9/16;
+        border-radius: 8px;
+        overflow: hidden;
+        position: relative;
+        background: var(--dark-3);
+        border: 1px solid rgba(123, 69, 139, 0.15);
+        cursor: pointer;
+        transition: var(--transition);
+      }
+      .media-card:hover {
+        border-color: var(--purple);
+        transform: translateY(-6px);
+        box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+      }
+      .media-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s ease;
+      }
+      .media-card:hover img {
+        transform: scale(1.08);
+      }
+      .media-overlay {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(12, 10, 16, 0.9) 0%,
+          transparent 60%
+        );
+      }
+      .media-play {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%) scale(0.8);
+        width: 52px;
+        height: 52px;
+        border-radius: 50%;
+        background: rgba(123, 69, 139, 0.8);
+        border: 2px solid var(--purple-soft);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: white;
+        font-size: 1rem;
+        opacity: 0;
+        transition: 0.3s;
+      }
+      .media-card:hover .media-play {
+        opacity: 1;
+        transform: translate(-50%, -50%) scale(1);
+      }
+      .media-label {
+        position: absolute;
+        bottom: 16px;
+        left: 16px;
+        font-family: "Playfair Display", serif;
+        font-size: 1rem;
+        color: white;
+        font-style: italic;
+      }
+      .media-tag {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        font-size: 0.62rem;
+        letter-spacing: 2px;
+        padding: 4px 10px;
+        border-radius: 20px;
+        background: rgba(123, 69, 139, 0.8);
+        color: white;
+        text-transform: uppercase;
+      }
+      .ig-cta {
+        text-align: center;
+        margin-top: 40px;
+      }
+
+      /* ─── TESTIMONIALS ─── */
+      .testimonials-section {
+        background: var(--dark-2);
+      }
+      .testimonials-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+        gap: 28px;
+      }
+      .testimonial-card {
+        background: var(--dark-3);
+        border: 1px solid rgba(123, 69, 139, 0.15);
+        border-radius: 12px;
+        padding: 32px;
+        position: relative;
+        transition: var(--transition);
+      }
+      .testimonial-card::before {
+        content: '"';
+        position: absolute;
+        top: 20px;
+        right: 28px;
+        font-family: "Playfair Display", serif;
+        font-size: 5rem;
+        color: rgba(123, 69, 139, 0.2);
+        line-height: 1;
+      }
+      .testimonial-card:hover {
+        border-color: rgba(123, 69, 139, 0.4);
+        transform: translateY(-4px);
+      }
+      .t-stars {
+        display: flex;
+        gap: 3px;
+        margin-bottom: 16px;
+      }
+      .t-stars i {
+        color: var(--gold);
+        font-size: 0.9rem;
+      }
+      .t-text {
+        font-size: 0.9rem;
+        line-height: 1.7;
+        color: var(--silver-light);
+        margin-bottom: 24px;
+        font-style: italic;
+      }
+      .t-author {
+        display: flex;
+        align-items: center;
+        gap: 14px;
+      }
+      .t-avatar {
+        width: 48px;
+        height: 48px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid var(--purple);
+      }
+      .t-name {
+        font-family: "Playfair Display", serif;
+        font-size: 1rem;
+        color: var(--white);
+      }
+      .t-loc {
+        font-size: 0.75rem;
+        color: var(--silver);
+      }
+
+      /* ─── FAQ ─── */
+      .faq-section {
+        background: var(--dark);
+      }
+      .faq-inner {
+        display: grid;
+        grid-template-columns: 1fr 1.4fr;
+        gap: 80px;
+        align-items: start;
+      }
+      .faq-list {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+      .faq-item {
+        background: var(--dark-2);
+        border: 1px solid rgba(123, 69, 139, 0.12);
+        border-radius: 8px;
+        overflow: hidden;
+        cursor: pointer;
+        transition: border-color 0.3s;
+      }
+      .faq-item:hover,
+      .faq-item.open {
+        border-color: rgba(123, 69, 139, 0.5);
+      }
+      .faq-q {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px 24px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        color: var(--white);
+      }
+      .faq-q i {
+        color: var(--purple-soft);
+        font-size: 0.8rem;
+        transition: transform 0.3s;
+        flex-shrink: 0;
+      }
+      .faq-item.open .faq-q i {
+        transform: rotate(45deg);
+      }
+      .faq-a {
+        max-height: 0;
+        overflow: hidden;
+        transition:
+          max-height 0.4s ease,
+          padding 0.3s;
+        font-size: 0.85rem;
+        color: var(--silver);
+        line-height: 1.7;
+        padding: 0 24px;
+      }
+      .faq-item.open .faq-a {
+        max-height: 200px;
+        padding: 0 24px 20px;
+      }
+
+      /* ─── CTA BANNER ─── */
+      .cta-banner {
+        background: linear-gradient(
+          135deg,
+          var(--purple-deep) 0%,
+          #1a0f22 50%,
+          var(--black) 100%
+        );
+        border-top: 1px solid rgba(123, 69, 139, 0.4);
+        border-bottom: 1px solid rgba(123, 69, 139, 0.4);
+        text-align: center;
+        padding: 100px 20px;
+        position: relative;
+        overflow: hidden;
+      }
+      .cta-banner::before {
+        content: "";
+        position: absolute;
+        width: 600px;
+        height: 600px;
+        border-radius: 50%;
+        background: radial-gradient(
+          circle,
+          rgba(123, 69, 139, 0.2) 0%,
+          transparent 70%
+        );
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        pointer-events: none;
+      }
+      .cta-banner h2 {
+        font-family: "Playfair Display", serif;
+        font-size: clamp(2rem, 4vw, 3.5rem);
+        color: var(--white);
+        margin-bottom: 16px;
+      }
+      .cta-banner h2 em {
+        font-style: italic;
+        color: var(--purple-soft);
+      }
+      .cta-banner p {
+        color: var(--silver);
+        font-size: 1rem;
+        margin-bottom: 40px;
+        max-width: 500px;
+        margin-left: auto;
+        margin-right: auto;
+      }
+      .btn-wa-big {
+        display: inline-flex;
+        align-items: center;
+        gap: 12px;
+        padding: 18px 52px;
+        background: #25d366;
+        color: #000;
+        text-decoration: none;
+        font-family: "DM Sans", sans-serif;
+        font-size: 0.9rem;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        border-radius: 60px;
+        transition: var(--transition);
+        box-shadow: 0 8px 32px rgba(37, 211, 102, 0.3);
+      }
+      .btn-wa-big:hover {
+        background: #20bc5a;
+        transform: translateY(-4px);
+        box-shadow: 0 16px 48px rgba(37, 211, 102, 0.35);
+      }
+
+      /* ─── FOOTER ─── */
+      footer {
+        background: var(--black);
+        border-top: 1px solid rgba(123, 69, 139, 0.15);
+        padding: 70px 0 32px;
+      }
+      .footer-grid {
+        display: grid;
+        grid-template-columns: 1.5fr 1fr 1fr 1fr;
+        gap: 48px;
+        margin-bottom: 60px;
+      }
+      .footer-brand p {
+        font-size: 0.85rem;
+        color: var(--silver);
+        line-height: 1.7;
+        margin: 16px 0 24px;
+        max-width: 280px;
+      }
+      .footer-social {
+        display: flex;
+        gap: 14px;
+      }
+      .footer-social a {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        border: 1px solid rgba(123, 69, 139, 0.3);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--silver);
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: var(--transition);
+      }
+      .footer-social a:hover {
+        border-color: var(--purple);
+        color: var(--purple-soft);
+        background: var(--purple-pale);
+        transform: translateY(-3px);
+      }
+      .footer-col h5 {
+        font-family: "Cinzel", serif;
+        font-size: 0.7rem;
+        letter-spacing: 3px;
+        text-transform: uppercase;
+        color: var(--purple-soft);
+        margin-bottom: 20px;
+      }
+      .footer-col ul {
+        list-style: none;
+      }
+      .footer-col ul li {
+        margin-bottom: 12px;
+      }
+      .footer-col ul li a {
+        color: var(--silver);
+        text-decoration: none;
+        font-size: 0.85rem;
+        transition: color 0.3s;
+      }
+      .footer-col ul li a:hover {
+        color: var(--white);
+      }
+      .footer-col p {
+        font-size: 0.85rem;
+        color: var(--silver);
+        line-height: 1.8;
+      }
+      .footer-bottom {
+        border-top: 1px solid rgba(123, 69, 139, 0.12);
+        padding-top: 28px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .footer-bottom p {
+        font-size: 0.78rem;
+        color: var(--silver);
+        opacity: 0.7;
+      }
+
+      /* ─── FADE-UP ANIMATION ─── */
+      .reveal {
+        opacity: 0;
+        transform: translateY(32px);
+        transition:
+          opacity 0.7s ease,
+          transform 0.7s ease;
+      }
+      .reveal.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+      .reveal-delay-1 {
+        transition-delay: 0.1s;
+      }
+      .reveal-delay-2 {
+        transition-delay: 0.2s;
+      }
+      .reveal-delay-3 {
+        transition-delay: 0.3s;
+      }
+      .reveal-delay-4 {
+        transition-delay: 0.4s;
+      }
+
+      /* ─── MOBILE NAV ─── */
+      .mobile-nav {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(5, 5, 8, 0.97);
+        z-index: 998;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 32px;
+      }
+      .mobile-nav.open {
+        display: flex;
+      }
+      .mobile-nav a {
+        font-family: "Playfair Display", serif;
+        font-size: 2rem;
+        color: var(--white);
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      .mobile-nav a:hover {
+        color: var(--purple-soft);
+      }
+      .mobile-close {
+        position: absolute;
+        top: 24px;
+        right: 32px;
+        background: transparent;
+        border: none;
+        color: var(--silver);
+        font-size: 1.5rem;
+        cursor: pointer;
+      }
+
+      /* ─── RESPONSIVE ─── */
+      @media (max-width: 1100px) {
+        .why-grid {
+          grid-template-columns: 1fr;
+        }
+        .why-visual {
+          display: none;
+        }
+        .footer-grid {
+          grid-template-columns: 1fr 1fr;
+        }
+        .media-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .faq-inner {
+          grid-template-columns: 1fr;
+        }
+      }
+      @media (max-width: 768px) {
+        .container {
+          padding: 0 20px;
+        }
+        .nav-links {
+          display: none;
+        }
+        .hamburger {
+          display: flex;
+        }
+        .hero h1 {
+          font-size: 2.5rem;
+        }
+        .hero-stats {
+          gap: 30px;
+          bottom: 60px;
+          left: 5%;
+        }
+        .products-grid {
+          grid-template-columns: 1fr;
+        }
+        .footer-grid {
+          grid-template-columns: 1fr;
+        }
+        .media-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+        .why-features {
+          grid-template-columns: 1fr;
+        }
+        .hero-buttons {
+          gap: 12px;
+        }
+        .btn-royal,
+        .btn-ghost {
+          padding: 14px 28px;
+          font-size: 0.75rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- MOBILE NAV -->
+    <div class="mobile-nav" id="mobileNav">
+      <button class="mobile-close" id="mobileClose">
+        <i class="fas fa-times"></i>
+      </button>
+      <a href="#showroom" onclick="closeMobile()">Showroom</a>
+      <a href="#why" onclick="closeMobile()">Excellence</a>
+      <a href="#media" onclick="closeMobile()">Media</a>
+      <a href="#testimonials" onclick="closeMobile()">Reviews</a>
+      <a href="#faq" onclick="closeMobile()">FAQ</a>
+      <a
+        href="#"
+        onclick="
+          openWA('Hello Cally Hair, I would like to place an order.');
+          closeMobile();
+        "
+        >Order via WhatsApp</a
+      >
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar" id="navbar">
+      <div class="container nav-inner">
+        <a href="#" class="logo">
+          <div class="logo-mark">
+            <img src="assets/logo.png" alt="" width="40px" />
+          </div>
+          <div class="logo-name">CALLY <span>HAIR</span></div>
+        </a>
+        <ul class="nav-links">
+          <li><a href="#showroom">Showroom</a></li>
+          <li><a href="#why">Excellence</a></li>
+          <li><a href="#media">Media</a></li>
+          <li><a href="#testimonials">Reviews</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li>
+            <a
+              href="#"
+              class="nav-wa-btn"
+              onclick="
+                openWA('Hello Cally Hair, I would like to place an order.');
+                return false;
+              "
+              ><i class="fab fa-whatsapp"></i> Order Now</a
+            >
+          </li>
+        </ul>
+        <div class="hamburger" id="hamburger">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-overlay"></div>
+      <div class="hero-overlay-2"></div>
+      <div class="hero-orb"></div>
+      <div class="container">
+        <div class="hero-content">
+          <div class="hero-eyebrow">
+            <span></span> Premium Nigerian Hair Vendor <span></span>
+          </div>
+          <h1>
+            Your Crown.
+            <em>Your Confidence.</em>
+          </h1>
+          <div class="hero-accent-line"></div>
+          <p class="hero-sub">
+            100% unprocessed human hair collections crafted for women who
+            command attention. Browse, compare, and order — no DMs needed.
+          </p>
+          <div class="hero-ctas">
+            <a href="#showroom" class="btn-royal"
+              >Explore Showroom <i class="fas fa-arrow-down"></i
+            ></a>
+            <a
+              href="#"
+              class="btn-ghost"
+              onclick="
+                openWA(
+                  'Hello Cally Hair, I would love to explore your luxury hair collections.',
+                );
+                return false;
+              "
+              ><i class="fab fa-whatsapp"></i> Chat Us</a
+            >
+          </div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div class="hero-stat">
+          <span class="hero-stat-num">2<span>K+</span></span>
+          <span class="hero-stat-label">Happy Clients</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">20<span>+</span></span>
+          <span class="hero-stat-label">Hair Styles</span>
+        </div>
+        <div class="hero-stat-divider"></div>
+        <div class="hero-stat">
+          <span class="hero-stat-num">36<span>+</span></span>
+          <span class="hero-stat-label">States Delivered</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- SHOWROOM -->
+    <div class="showroom-header" id="showroom">
+      <div class="container">
+        <div class="showroom-header-inner">
+          <div
+            class="section-label reveal"
+            style="justify-content: center; --before: none"
+          >
+            The Luxury Showroom
+          </div>
+          <h2 class="section-title reveal" style="text-align: center">
+            Browse All Collections
+          </h2>
+          <p
+            class="section-sub reveal"
+            style="text-align: center; margin: 0 auto 40px"
+          >
+            Full pricing, specs & details — no need to DM us first. Find your
+            perfect hair below.
+          </p>
+          <div class="search-zone">
+            <div class="search-input-wrap">
+              <input
+                type="text"
+                id="searchInput"
+                placeholder="Search by style, texture, length... (e.g. Straight, Wig, Curl)"
+                autocomplete="off"
+              />
+              <button
+                class="clear-btn"
+                id="clearBtn"
+                style="display: none"
+                title="Clear search"
+              >
+                <i class="fas fa-times"></i>
+              </button>
+              <button class="search-btn" id="searchBtn">
+                <i class="fas fa-search"></i>
+              </button>
+            </div>
+            <div class="filter-tags" id="filterTags">
+              <button class="filter-tag active" data-filter="all">
+                All Styles
+              </button>
+              <button class="filter-tag" data-filter="straight">
+                Straight
+              </button>
+              <button class="filter-tag" data-filter="wave">Waves</button>
+              <button class="filter-tag" data-filter="curl">
+                Curls & Kinky
+              </button>
+              <button class="filter-tag" data-filter="wig">Wigs</button>
+              <button class="filter-tag" data-filter="closure">
+                Closures & Frontal
+              </button>
+              <button class="filter-tag" data-filter="bundle">Bundles</button>
+            </div>
+          </div>
+        </div>
+        <div class="result-bar">
+          <span class="result-count" id="resultCount"
+            ><strong id="resultNum">20</strong> collections available</span
+          >
+        </div>
+      </div>
+    </div>
+
+    <div class="section" style="background: var(--black); padding-top: 40px">
+      <div class="container">
+        <div class="products-grid" id="productsGrid"></div>
+      </div>
+    </div>
+
+    <!-- WHY CALLY -->
+    <div class="why-section section" id="why">
+      <div class="container">
+        <div class="why-grid">
+          <div class="why-visual reveal">
+            <img
+              src=" assets/logo.png"
+              alt="Cally Hair Quality"
+              class="why-img"
+            />
+            <div class="why-img-accent"></div>
+          </div>
+          <div>
+            <div class="section-label reveal">The Cally Standard</div>
+            <h2 class="section-title reveal">
+              Why Choose <em>Cally Hair?</em>
+            </h2>
+            <p class="section-sub reveal">
+              Every piece in our collection goes through rigorous quality
+              checks. We source only Grade 10A unprocessed human hair — because
+              you deserve nothing less than royal.
+            </p>
+            <div class="why-features">
+              <div class="why-feature reveal reveal-delay-1">
+                <div class="why-icon"><i class="fas fa-crown"></i></div>
+                <div>
+                  <div class="why-feature-title">Grade 10A Hair</div>
+                  <p class="why-feature-text">
+                    Highest quality 100% unprocessed human hair — zero synthetic
+                    blend.
+                  </p>
+                </div>
+              </div>
+              <div class="why-feature reveal reveal-delay-2">
+                <div class="why-icon"><i class="fas fa-infinity"></i></div>
+                <div>
+                  <div class="why-feature-title">Lasts 12+ Months</div>
+                  <p class="why-feature-text">
+                    With proper care, our hair lasts over a year without losing
+                    its natural shine.
+                  </p>
+                </div>
+              </div>
+              <div class="why-feature reveal reveal-delay-3">
+                <div class="why-icon"><i class="fas fa-feather-alt"></i></div>
+                <div>
+                  <div class="why-feature-title">Tangle & Shed Free</div>
+                  <p class="why-feature-text">
+                    Minimal shedding, effortless detangling — every single time.
+                  </p>
+                </div>
+              </div>
+              <div class="why-feature reveal reveal-delay-4">
+                <div class="why-icon"><i class="fas fa-truck-fast"></i></div>
+                <div>
+                  <div class="why-feature-title">Nationwide Delivery</div>
+                  <p class="why-feature-text">
+                    Fast, insured, and tracked shipping to all 36 states in
+                    Nigeria.
+                  </p>
+                </div>
+              </div>
+              <div class="why-feature reveal reveal-delay-1">
+                <div class="why-icon">
+                  <i class="fas fa-fire-flame-curved"></i>
+                </div>
+                <div>
+                  <div class="why-feature-title">Heat Friendly</div>
+                  <p class="why-feature-text">
+                    Curly, straighten, or dye — our hair holds up to all
+                    styling.
+                  </p>
+                </div>
+              </div>
+              <div class="why-feature reveal reveal-delay-2">
+                <div class="why-icon"><i class="fas fa-shield-halved"></i></div>
+                <div>
+                  <div class="why-feature-title">Verified & Trusted</div>
+                  <p class="why-feature-text">
+                    Over 2,000 verified Nigerian customers and growing every
+                    day.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MEDIA / VIDEO GALLERY -->
+    <div class="media-section section" id="media">
+      <div class="container">
+        <div class="media-intro reveal">
+          <div class="section-label" style="justify-content: center">
+            Hair Lookbook
+          </div>
+          <h2 class="section-title" style="text-align: center">
+            See Our <em>Collections In Motion</em>
+          </h2>
+          <p class="section-sub" style="text-align: center">
+            No more scrolling Instagram for hours. Every style — right here.
+            Click any card to inquire directly on WhatsApp.
+          </p>
+        </div>
+        <div class="media-grid" id="mediaGrid"></div>
+        <div class="ig-cta reveal" style="margin-top: 40px">
+          <a
+            href="https://instagram.com"
+            target="_blank"
+            class="btn-ghost"
+            style="margin: 0 auto"
+            ><i class="fab fa-instagram"></i> Follow @callyhairbeauty</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- TESTIMONIALS -->
+    <div class="testimonials-section section" id="testimonials">
+      <div class="container">
+        <div style="text-align: center; margin-bottom: 60px">
+          <div class="section-label reveal" style="justify-content: center">
+            Client Love
+          </div>
+          <h2 class="section-title reveal" style="text-align: center">
+            Voices of <em>Elegance</em>
+          </h2>
+        </div>
+        <div class="testimonials-grid" id="testimonialsGrid"></div>
+      </div>
+    </div>
+
+    <!-- FAQ -->
+    <div class="faq-section section" id="faq">
+      <div class="container">
+        <div class="faq-inner">
+          <div>
+            <div class="section-label reveal">Common Questions</div>
+            <h2 class="section-title reveal">
+              Everything <em>You Need To Know</em>
+            </h2>
+            <p class="section-sub reveal" style="margin-bottom: 36px">
+              Can't find your answer? Message us directly on WhatsApp — we're
+              available 7 days a week.
+            </p>
+            <a
+              href="#"
+              class="btn-royal reveal"
+              onclick="
+                openWA(
+                  'Hello Cally Hair, I have a question about your products.',
+                );
+                return false;
+              "
+              ><i class="fab fa-whatsapp"></i> Ask on WhatsApp</a
+            >
+          </div>
+          <div class="faq-list reveal" id="faqList"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- CTA BANNER -->
+    <div class="cta-banner">
+      <h2 class="reveal">Ready To Elevate <em>Your Beauty?</em></h2>
+      <p class="reveal">
+        Join over 2,000 queens wearing Cally Hair. Your crown is one message
+        away.
+      </p>
+      <a
+        href="#"
+        class="btn-wa-big reveal"
+        onclick="
+          openWA(
+            'Hello Cally Hair, I am ready to order. Please help me choose the right collection.',
+          );
+          return false;
+        "
+      >
+        <i class="fab fa-whatsapp"></i> Order On WhatsApp Now
+      </a>
+    </div>
+
+    <!-- FOOTER -->
+    <footer id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="logo">
+              <div class="logo-mark">C</div>
+              <div class="logo-name" style="font-size: 1rem">
+                CALLY <span>HAIR</span>
+              </div>
+            </div>
+            <p>
+              Nigeria's premium luxury hair showroom. Every woman deserves to
+              wear her crown with confidence.
+            </p>
+            <div class="footer-social">
+              <a
+                href="#"
+                onclick="
+                  openWA('Hello Cally Hair!');
+                  return false;
+                "
+                ><i class="fab fa-whatsapp"></i
+              ></a>
+              <a href="https://instagram.com" target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="https://facebook.com" target="_blank"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="https://threads.net" target="_blank"
+                ><i class="fab fa-threads"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h5>Collections</h5>
+            <ul>
+              <li><a href="#showroom">Bone Straight</a></li>
+              <li><a href="#showroom">Deep Wave</a></li>
+              <li><a href="#showroom">Pixie Curl</a></li>
+              <li><a href="#showroom">Frontal Wigs</a></li>
+              <li><a href="#showroom">Closures</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Quick Links</h5>
+            <ul>
+              <li><a href="#why">Why Cally Hair</a></li>
+              <li><a href="#media">Lookbook</a></li>
+              <li><a href="#testimonials">Reviews</a></li>
+              <li><a href="#faq">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h5>Contact</h5>
+            <p>
+              📍 Lagos, Nigeria<br />
+              (Nationwide Delivery)<br /><br />
+              🕐 Mon–Sat: 9am – 7pm<br />
+              Sunday: WhatsApp only<br /><br />
+              <a
+                href="#"
+                onclick="
+                  openWA('Hello Cally Hair!');
+                  return false;
+                "
+                style="color: var(--purple-soft); text-decoration: none"
+                >💬 Message us on WhatsApp</a
+              >
+            </p>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>© 2025 CALLY HAIR BEAUTY STORE — Luxury Redefined</p>
+          <p>Powered by elegance. Built for queens.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // ─── WHATSAPP ───
+      const WA_NUMBER = "2348000000000"; // REPLACE with real number
+      function openWA(msg) {
+        window.open(
+          `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`,
+          "_blank",
+        );
+      }
+
+      // ─── NAV SCROLL ───
+      window.addEventListener("scroll", () => {
+        document
+          .getElementById("navbar")
+          .classList.toggle("scrolled", window.scrollY > 60);
+      });
+
+      // ─── HAMBURGER ───
+      document.getElementById("hamburger").addEventListener("click", () => {
+        document.getElementById("mobileNav").classList.add("open");
+      });
+      document
+        .getElementById("mobileClose")
+        .addEventListener("click", closeMobile);
+      function closeMobile() {
+        document.getElementById("mobileNav").classList.remove("open");
+      }
+
+      // ─── PRODUCT DATA ───
+      const products = [
+        {
+          name: "Bone Straight",
+          category: "straight",
+          badge: "Bestseller",
+          desc: "Pin-straight, glass-like finish with luminous shine. Zero frizz, maximum elegance.",
+          price: "₦185,000",
+          img: "./assets/9.jpg",
+          details: {
+            texture: "Silky Straight",
+            lengths: "12–30 inches",
+            origin: "Vietnamese",
+            weight: "100g/bundle",
+          },
+          chips: ["Heat Friendly", "Dyeable", "No Shedding"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Bone Straight collection. Please share more details and pricing.",
+        },
+        {
+          name: "Pixie Curl",
+          category: "curl",
+          badge: "Trending",
+          desc: "Bouncy, perfectly-defined pixie curls full of volume, playfulness, and personality.",
+          price: "₦210,000",
+          img: " ./assets/4.jpg",
+          details: {
+            texture: "Tight Curl",
+            lengths: "8–22 inches",
+            origin: "Brazilian",
+            weight: "100g/bundle",
+          },
+          chips: ["Tangle Free", "Full Volume", "Natural Curl"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Pixie Curl collection. Please share more details.",
+        },
+        {
+          name: "Deep Wave",
+          category: "wave",
+          badge: "",
+          desc: "Luscious deep waves with intense body and natural flow. Effortless glamour.",
+          price: "₦198,000",
+          img: " ./assets/2.jpg",
+          details: {
+            texture: "Deep Wave",
+            lengths: "10–28 inches",
+            origin: "Peruvian",
+            weight: "100g/bundle",
+          },
+          chips: ["Moisturizing", "Heat Friendly", "Long Lasting"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Deep Wave collection.",
+        },
+        {
+          name: "Loose Wave",
+          category: "wave",
+          badge: "",
+          desc: "Effortless beachy waves with a soft, romantic drape. Perfect for any occasion.",
+          price: "₦205,000",
+          img: "./assets/8.jpg",
+          details: {
+            texture: "Loose Wave",
+            lengths: "10–30 inches",
+            origin: "Malaysian",
+            weight: "100g/bundle",
+          },
+          chips: ["Natural Flow", "Soft", "Dyeable"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Loose Wave collection.",
+        },
+        {
+          name: "Water Wave",
+          category: "wave",
+          badge: "",
+          desc: "Hydrated wave pattern with amazing luster and silky movement. Naturally wet look.",
+          price: "₦215,000",
+          img: "./assets/6.jpg",
+          details: {
+            texture: "Water Wave",
+            lengths: "10–26 inches",
+            origin: "Brazilian",
+            weight: "100g/bundle",
+          },
+          chips: ["Wet & Wavy", "Shiny", "No Frizz"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Water Wave collection.",
+        },
+        {
+          name: "Body Wave",
+          category: "wave",
+          badge: "New In",
+          desc: "Voluminous body wave with a gentle S-pattern. Versatile for all occasions.",
+          price: "₦200,000",
+          img: "./assets/3.jpg",
+          details: {
+            texture: "Body Wave",
+            lengths: "10–30 inches",
+            origin: "Indian",
+            weight: "100g/bundle",
+          },
+          chips: ["Versatile", "Full Body", "Heat Friendly"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Body Wave collection.",
+        },
+        {
+          name: "Curly Collection",
+          category: "curl",
+          badge: "",
+          desc: "Soft spiral curls, romantic and luxurious with voluminous bounce that commands attention.",
+          price: "₦225,000",
+          img: "./assets/1.jpg",
+          details: {
+            texture: "Spiral Curl",
+            lengths: "8–20 inches",
+            origin: "Brazilian",
+            weight: "100g/bundle",
+          },
+          chips: ["Springy", "Full Volume", "No Shedding"],
+          waMsg: "Hello Cally Hair, I am interested in the Curly Collection.",
+        },
+        {
+          name: "Kinky Curly",
+          category: "curl",
+          badge: "",
+          desc: "Tight, defined kinky curls that perfectly mimic natural afro-textured hair.",
+          price: "₦235,000",
+          img: "./assets/5.jpg",
+          details: {
+            texture: "4B / 4C Curl",
+            lengths: "8–18 inches",
+            origin: "Cambodian",
+            weight: "100g/bundle",
+          },
+          chips: ["Afro-texture", "Shrinkage Free", "Natural Look"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Kinky Curly collection.",
+        },
+        {
+          name: "Sensational Curl",
+          category: "curl",
+          badge: "Fan Favourite",
+          desc: "Soft, frizz-free defined curl pattern. Holds definition through humidity and daily wear.",
+          price: "₦228,000",
+          img: "./assets/11.jpg",
+          details: {
+            texture: "3C Curl",
+            lengths: "10–24 inches",
+            origin: "Vietnamese",
+            weight: "100g/bundle",
+          },
+          chips: ["Frizz-Free", "Long Wear", "Defined Curls"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Sensational Curl collection.",
+        },
+        {
+          name: "Titanium Straight",
+          category: "straight",
+          badge: "Premium",
+          desc: "Ultra-sleek, zero-frizz straight hair with mirror-like glass shine. Ultimate sophistication.",
+          price: "₦250,000",
+          img: "./assets/3.jpg",
+          details: {
+            texture: "Super Straight",
+            lengths: "12–32 inches",
+            origin: "Vietnamese",
+            weight: "100g/bundle",
+          },
+          chips: ["Mirror Shine", "Ultra Sleek", "Thick Density"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Titanium Straight collection.",
+        },
+        {
+          name: "Brazilian Straight",
+          category: "straight",
+          badge: "",
+          desc: "Silky Brazilian straight hair, naturally soft, thick, and extremely durable for long-term wear.",
+          price: "₦270,000",
+          img: "./assets/7.jpg",
+          details: {
+            texture: "Silky Straight",
+            lengths: "12–30 inches",
+            origin: "Brazilian",
+            weight: "100g/bundle",
+          },
+          chips: ["Thick & Dense", "Dyeable", "Durable"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Brazilian Straight collection.",
+        },
+        {
+          name: "Yaki Straight",
+          category: "straight",
+          badge: "",
+          desc: "Textured straight hair that perfectly mimics freshly relaxed natural hair. Realistic and elegant.",
+          price: "₦240,000",
+          img: " ./assets/3.jpg",
+          details: {
+            texture: "Yaki Texture",
+            lengths: "10–26 inches",
+            origin: "Indian",
+            weight: "100g/bundle",
+          },
+          chips: ["Natural Texture", "Blends with Hair", "Heat Friendly"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Yaki Straight collection.",
+        },
+        {
+          name: "HD Lace Frontal Wig",
+          category: "wig",
+          badge: "Premium",
+          desc: "360° HD lace frontal wig with pre-plucked hairline and natural baby hairs. Undetectable.",
+          price: "₦380,000",
+          img: "./assets/2.jpg",
+          details: {
+            type: "360 Lace Front",
+            density: "150% / 180%",
+            cap: "Adjustable",
+            lace: "HD Transparent",
+          },
+          chips: ["Pre-Plucked", "Baby Hairs", "Glueless Option"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the HD Lace Frontal Wig.",
+        },
+        {
+          name: "Glueless Wig",
+          category: "wig",
+          badge: "Bestseller",
+          desc: "Ready-to-wear glueless wig with adjustable elastic band and combs. On & off in minutes.",
+          price: "₦350,000",
+          img: "./assets/11.jpg",
+          details: {
+            type: "Glueless",
+            density: "130% / 150%",
+            cap: "Medium Cap",
+            lace: "Swiss Lace",
+          },
+          chips: ["No Glue Needed", "Secure Fit", "Beginner Friendly"],
+          waMsg: "Hello Cally Hair, I am interested in the Glueless Wig.",
+        },
+        {
+          name: "Short Bob Wig",
+          category: "wig",
+          badge: "Trending",
+          desc: "Chic, modern short bob wig. Low-maintenance luxury that makes a bold fashion statement.",
+          price: "₦195,000",
+          img: "./assets/9.jpg",
+          details: {
+            type: "Bob Cut",
+            density: "150%",
+            cap: "Adjustable",
+            lace: "4x4 Closure",
+          },
+          chips: ["Chic & Edgy", "Easy Style", "Short Length"],
+          waMsg: "Hello Cally Hair, I am interested in the Short Bob Wig.",
+        },
+        {
+          name: "Deep Wave Wig",
+          category: "wig",
+          badge: "",
+          desc: "Full lace deep wave wig with natural wave pattern and beautiful movement from root to tip.",
+          price: "₦365,000",
+          img: "./assets/8.jpg",
+          details: {
+            type: "Full Lace",
+            density: "180%",
+            cap: "Medium Cap",
+            lace: "HD Lace",
+          },
+          chips: ["Full Volume", "Natural Pattern", "Colourable"],
+          waMsg: "Hello Cally Hair, I am interested in the Deep Wave Wig.",
+        },
+        {
+          name: "4x4 Lace Closure",
+          category: "closure",
+          badge: "",
+          desc: "Seamless 4x4 HD lace closure with bleached knots and natural scalp illusion. Perfect finish.",
+          price: "₦115,000",
+          img: "./assets/4.jpg",
+          details: {
+            size: "4x4 inches",
+            knots: "Bleached",
+            type: "Free Part",
+            lace: "HD Swiss",
+          },
+          chips: ["Natural Part", "Bleached Knots", "Undetectable"],
+          waMsg: "Hello Cally Hair, I am interested in the 4x4 Lace Closure.",
+        },
+        {
+          name: "5x5 HD Closure",
+          category: "closure",
+          badge: "Premium",
+          desc: "Wider 5x5 HD closure for a fuller, more versatile parting space. Ultra-thin and natural.",
+          price: "₦135,000",
+          img: "./assets/5.jpg",
+          details: {
+            size: "5x5 inches",
+            knots: "Bleached",
+            type: "Free Part",
+            lace: "HD Transparent",
+          },
+          chips: ["Wide Part", "Thin Lace", "Invisible Knots"],
+          waMsg: "Hello Cally Hair, I am interested in the 5x5 HD Closure.",
+        },
+        {
+          name: "13x4 Lace Frontal",
+          category: "closure",
+          badge: "New In",
+          desc: "Full 13x4 lace frontal for complete hairline coverage. Pre-plucked, natural baby hairs included.",
+          price: "₦175,000",
+          img: "./assets/1.jpg",
+          details: {
+            size: "13x4 inches",
+            knots: "Pre-plucked",
+            type: "360 Style",
+            lace: "HD Lace",
+          },
+          chips: ["Full Coverage", "Baby Hairs", "Natural Hairline"],
+          waMsg: "Hello Cally Hair, I am interested in the 13x4 Lace Frontal.",
+        },
+        {
+          name: "Straight Bundle Deal",
+          category: "bundle",
+          badge: "Value Deal",
+          desc: "3-bundle deal of premium straight hair — the complete package for a full, lush install.",
+          price: "₦420,000",
+          img: "./assets/3.jpg",
+          details: {
+            includes: "3 Bundles",
+            lengths: "Mix lengths",
+            origin: "Brazilian",
+            weight: "300g total",
+          },
+          chips: ["3-Pack Deal", "Full Density", "Best Value"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Straight Bundle Deal (3 bundles).",
+        },
+        {
+          name: "Wave Bundle Deal",
+          category: "bundle",
+          badge: "Value Deal",
+          desc: "3-bundle deep/body wave deal — everything you need for a full, gorgeous install.",
+          price: "₦450,000",
+          img: "./assets/6.jpg",
+          details: {
+            includes: "3 Bundles",
+            lengths: "Mix lengths",
+            origin: "Brazilian",
+            weight: "300g total",
+          },
+          chips: ["3-Pack Deal", "Mixed Waves", "Thick & Full"],
+          waMsg:
+            "Hello Cally Hair, I am interested in the Wave Bundle Deal (3 bundles).",
+        },
+        {
+          name: "Butterfly Locs",
+          category: "curl",
+          badge: "Protective",
+          desc: "Handcrafted butterfly locs — a chic protective style with a bohemian, goddess aesthetic.",
+          price: "₦280,000",
+          img: "./assets/7.jpg",
+          details: {
+            texture: "Butterfly Locs",
+            lengths: "18–30 inches",
+            type: "Protective",
+            weight: "Lightweight",
+          },
+          chips: ["Protective Style", "Bohemian", "Low Maintenance"],
+          waMsg: "Hello Cally Hair, I am interested in the Butterfly Locs.",
+        },
+      ];
+
+      // ─── MEDIA LOOKBOOK DATA ───
+      const mediaItems = [
+        {
+          img: " ./assets/9.jpg",
+          label: "Bone Straight Look",
+          tag: "Straight",
+        },
+        {
+          img: " ./assets/222 (5).jpg",
+          label: "Pixie Curl Glam",
+          tag: "Curls",
+        },
+        {
+          img: " ./assets/6.jpg",
+          label: "Wave Goddess",
+          tag: "Waves",
+        },
+        {
+          img: "./assets/4444.jpg",
+          label: "Curly Queen",
+          tag: "Curly",
+        },
+        {
+          img: "./assets/5555.jpg",
+          label: "Wig Install",
+          tag: "Wigs",
+        },
+        {
+          img: "./assets/5.jpg",
+          label: "Frontal Elegance",
+          tag: "Closure",
+        },
+        {
+          img: "./assets/11.jpg",
+          label: "Deep Wave Royalty",
+          tag: "Deep Wave",
+        },
+        {
+          img: "./assets/1.jpg",
+          label: "Locs Goddess",
+          tag: "Protective",
+        },
+      ];
+
+      // ─── TESTIMONIALS DATA ───
+      const testimonials = [
+        {
+          name: "Adaeze O.",
+          location: "Lagos",
+          stars: 5,
+          img: "https://randomuser.me/api/portraits/women/68.jpg",
+          text: "The Bone Straight is absolutely flawless! It's silky, no shedding, and I've been wearing it for 5 months with zero issues. My confidence has hit an all-time high. Cally Hair is the only vendor I trust.",
+        },
+        {
+          name: "Tolani B.",
+          location: "Abuja",
+          stars: 5,
+          img: "https://randomuser.me/api/portraits/women/44.jpg",
+          text: "I've tried so many vendors but Cally Hair's Deep Wave is unmatched. It maintained its pattern for months with minimal care. Worth every single naira. My friends won't stop asking where I got it.",
+        },
+        {
+          name: "Chidinma K.",
+          location: "Port Harcourt",
+          stars: 5,
+          img: "https://randomuser.me/api/portraits/women/90.jpg",
+          text: "The HD lace frontal wig looks so natural, people actually thought it was my real hair growing. Delivery was fast, packaging was beautiful, and customer service was amazing. I'm a customer for life.",
+        },
+        {
+          name: "Funke A.",
+          location: "Ibadan",
+          stars: 5,
+          img: "https://randomuser.me/api/portraits/women/32.jpg",
+          text: "I ordered the Pixie Curl bundle and it arrived within 2 days — even to Ibadan! The curl pattern is exactly as shown. No false advertising. Cally Hair is truly luxury at its finest.",
+        },
+        {
+          name: "Blessing C.",
+          location: "Enugu",
+          stars: 5,
+          img: "https://randomuser.me/api/portraits/women/55.jpg",
+          text: "Ordered the 4x4 closure and it blended so perfectly with my bundles. The bleached knots were done beautifully. I used to spend hours asking vendors questions but the Cally website answered everything.",
+        },
+        {
+          name: "Priscilla M.",
+          location: "Lagos",
+          stars: 5,
+          img: "https://randomuser.me/api/portraits/women/77.jpg",
+          text: "Water wave bundle is everything I dreamed of. Extremely soft, natural, and I've coloured it twice with no damage. Cally Hair has converted me from cheap hair permanently. Luxury is actually affordable here.",
+        },
+      ];
+
+      // ─── FAQ DATA ───
+      const faqs = [
+        {
+          q: "How long does delivery take?",
+          a: "Lagos: 1–2 business days. Other states: 2–5 business days. We use insured, tracked shipping nationwide.",
+        },
+        {
+          q: "Do you offer nationwide delivery?",
+          a: "Yes! We deliver to all 36 states in Nigeria. DHL and GIG Logistics are our primary shipping partners.",
+        },
+        {
+          q: "How do I place an order?",
+          a: "Simply click 'Order Via WhatsApp' on any product card. Our team responds within minutes with payment details and confirmation.",
+        },
+        {
+          q: "Can I see prices without asking?",
+          a: "Absolutely — that's why we built this site! All prices are listed directly on each product card, so you can browse freely.",
+        },
+        {
+          q: "Can I customize my wig?",
+          a: "Yes! We offer custom wig making based on your specifications — length, density, texture, cap size, and more. Contact us on WhatsApp.",
+        },
+        {
+          q: "What payment methods do you accept?",
+          a: "Bank transfer, card payments via Paystack, and secure payment links. All payment details are shared upon order confirmation.",
+        },
+        {
+          q: "How do I care for my Cally Hair?",
+          a: "Use a sulphate-free shampoo, deep condition weekly, and always detangle from tip to root. Store on a wig stand when not in use.",
+        },
+        {
+          q: "Is there a return or exchange policy?",
+          a: "Yes — if your item arrives damaged or incorrect, we resolve it immediately. Contact us within 48 hours of delivery with photos.",
+        },
+      ];
+
+      // ─── STATE ───
+      let activeFilter = "all";
+      let searchTerm = "";
+
+      // ─── RENDER PRODUCTS ───
+      function renderProducts() {
+        const grid = document.getElementById("productsGrid");
+        const filtered = products.filter((p) => {
+          const catMatch =
+            activeFilter === "all" || p.category === activeFilter;
+          const term = searchTerm.toLowerCase();
+          const searchMatch =
+            !term ||
+            p.name.toLowerCase().includes(term) ||
+            p.desc.toLowerCase().includes(term) ||
+            p.category.toLowerCase().includes(term) ||
+            (p.details &&
+              Object.values(p.details).some((v) =>
+                v.toLowerCase().includes(term),
+              )) ||
+            (p.chips && p.chips.some((c) => c.toLowerCase().includes(term)));
+          return catMatch && searchMatch;
+        });
+
+        document.getElementById("resultNum").textContent = filtered.length;
+
+        grid.innerHTML =
+          filtered.length === 0
+            ? `<div class="no-results"><i class="fas fa-search"></i><h3>No collections found</h3><p>Try a different search or clear filters to see all styles.</p></div>`
+            : filtered
+                .map(
+                  (p) => `
+        <div class="product-card reveal">
+          <div class="card-img-wrap">
+            <img src="${p.img}" alt="${p.name}" loading="lazy">
+            ${p.badge ? `<span class="card-badge">${p.badge}</span>` : ""}
+            <div class="card-overlay"></div>
+            <div class="card-quick-info">
+              <div class="quick-detail">
+                ${p.chips.map((c) => `<span class="quick-chip">${c}</span>`).join("")}
+              </div>
+            </div>
+          </div>
+          <div class="card-body">
+            <div class="card-category">${p.category.toUpperCase()}</div>
+            <h3 class="card-name">${p.name}</h3>
+            <p class="card-desc">${p.desc}</p>
+            <div class="card-details">
+              ${Object.entries(p.details)
+                .map(
+                  ([k, v]) => `
+                <div class="card-detail-item">
+                  <span class="detail-label">${k}</span>
+                  <span class="detail-value">${v}</span>
+                </div>
+              `,
+                )
+                .join("")}
+            </div>
+          </div>
+          <div class="card-footer">
+            <div class="card-price-row">
+              <div>
+                <span class="card-price-sub">Starting from</span>
+                <div class="card-price">${p.price}</div>
+              </div>
+              <div class="card-availability">
+                <span class="avail-dot"></span> In Stock
+              </div>
+            </div>
+            <a href="#" class="card-wa-btn" onclick="openWA('${p.waMsg.replace(/'/g, "\\'")}'); return false;">
+              <i class="fab fa-whatsapp"></i> Order Via WhatsApp
+            </a>
+          </div>
+        </div>
+      `,
+                )
+                .join("");
+
+        observeReveal();
+      }
+
+      // ─── RENDER MEDIA ───
+      function renderMedia() {
+        const grid = document.getElementById("mediaGrid");
+        grid.innerHTML = mediaItems
+          .map(
+            (m) => `
+      <div class="media-card" onclick="openWA('Hello Cally Hair, I saw the ${m.label} in your lookbook and I would love to know more!')">
+        <img src="${m.img}" alt="${m.label}" loading="lazy">
+        <div class="media-overlay"></div>
+        <span class="media-tag">${m.tag}</span>
+        <div class="media-play"><i class="fas fa-play"></i></div>
+        <div class="media-label">${m.label}</div>
+      </div>
+    `,
+          )
+          .join("");
+      }
+
+      // ─── RENDER TESTIMONIALS ───
+      function renderTestimonials() {
+        const grid = document.getElementById("testimonialsGrid");
+        grid.innerHTML = testimonials
+          .map(
+            (t) => `
+      <div class="testimonial-card reveal">
+        <div class="t-stars">${Array(t.stars).fill('<i class="fas fa-star"></i>').join("")}</div>
+        <p class="t-text">"${t.text}"</p>
+        <div class="t-author">
+          <img src="${t.img}" alt="${t.name}" class="t-avatar">
+          <div>
+            <div class="t-name">${t.name}</div>
+            <div class="t-loc">📍 ${t.location}</div>
+          </div>
+        </div>
+      </div>
+    `,
+          )
+          .join("");
+      }
+
+      // ─── RENDER FAQ ───
+      function renderFAQ() {
+        const list = document.getElementById("faqList");
+        list.innerHTML = faqs
+          .map(
+            (f, i) => `
+      <div class="faq-item" data-i="${i}">
+        <div class="faq-q">${f.q} <i class="fas fa-plus"></i></div>
+        <div class="faq-a">${f.a}</div>
+      </div>
+    `,
+          )
+          .join("");
+
+        list.querySelectorAll(".faq-item").forEach((item) => {
+          item.querySelector(".faq-q").addEventListener("click", () => {
+            const isOpen = item.classList.contains("open");
+            list
+              .querySelectorAll(".faq-item")
+              .forEach((el) => el.classList.remove("open"));
+            if (!isOpen) item.classList.add("open");
+          });
+        });
+      }
+
+      // ─── FILTER TAGS ───
+      document.getElementById("filterTags").addEventListener("click", (e) => {
+        const tag = e.target.closest(".filter-tag");
+        if (!tag) return;
+        document
+          .querySelectorAll(".filter-tag")
+          .forEach((t) => t.classList.remove("active"));
+        tag.classList.add("active");
+        activeFilter = tag.dataset.filter;
+        renderProducts();
+      });
+
+      // ─── SEARCH ───
+      const searchInput = document.getElementById("searchInput");
+      const clearBtn = document.getElementById("clearBtn");
+
+      function doSearch() {
+        searchTerm = searchInput.value.trim();
+        clearBtn.style.display = searchTerm ? "block" : "none";
+        renderProducts();
+      }
+
+      searchInput.addEventListener("input", doSearch);
+      searchInput.addEventListener(
+        "keydown",
+        (e) => e.key === "Enter" && doSearch(),
+      );
+      document.getElementById("searchBtn").addEventListener("click", doSearch);
+      clearBtn.addEventListener("click", () => {
+        searchInput.value = "";
+        searchTerm = "";
+        clearBtn.style.display = "none";
+        renderProducts();
+      });
+
+      // ─── SCROLL REVEAL ───
+      function observeReveal() {
+        const els = document.querySelectorAll(".reveal:not(.visible)");
+        const io = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((e) => {
+              if (e.isIntersecting) {
+                e.target.classList.add("visible");
+                io.unobserve(e.target);
+              }
+            });
+          },
+          { threshold: 0.1 },
+        );
+        els.forEach((el) => io.observe(el));
+      }
+
+      // ─── INIT ───
+      renderProducts();
+      renderMedia();
+      renderTestimonials();
+      renderFAQ();
+      observeReveal();
+    </script>
+  </body>
+</html>
